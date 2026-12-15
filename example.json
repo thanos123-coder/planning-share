@@ -1,0 +1,54 @@
+{
+  "people": [
+    {
+      "person": "Ren",
+      "share": 1
+    },
+    {
+      "person": "Lee",
+      "share": 1
+    }
+  ],
+  "duties": [
+    {
+      "duty": "Arrange music",
+      "bundle": "Music",
+      "owner": "Ren",
+      "allowed": "Ren",
+      "noticing": 10,
+      "booking": 20,
+      "doing": 20,
+      "followup": 10
+    },
+    {
+      "duty": "Reserve books",
+      "bundle": "Library",
+      "owner": "Ren",
+      "allowed": "Ren|Lee",
+      "noticing": 5,
+      "booking": 5,
+      "doing": 0,
+      "followup": 0
+    },
+    {
+      "duty": "Return books",
+      "bundle": "Library",
+      "owner": "Ren",
+      "allowed": "Ren|Lee",
+      "noticing": 0,
+      "booking": 0,
+      "doing": 20,
+      "followup": 0
+    },
+    {
+      "duty": "Market run",
+      "bundle": "Errands",
+      "owner": "Lee",
+      "allowed": "Lee|Ren",
+      "noticing": 5,
+      "booking": 0,
+      "doing": 25,
+      "followup": 0
+    }
+  ]
+}

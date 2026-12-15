@@ -1,0 +1,33 @@
+{
+  "name": "Planning Share",
+  "slug": "planning-share",
+  "job": "Compare how much household planning and follow-through each person carries and suggest a fair exchange of whole responsibilities.",
+  "category": "Household logistics",
+  "color": "#116653",
+  "tint": "#e1f3eb",
+  "story": "Ren spends 50 minutes arranging activities and 40 doing them. Lee spends 30 minutes on errands. They agree on equal time. Moving one self-contained 30-minute responsibility from Ren to Lee could bring both to 60 minutes.",
+  "tables": {
+    "people": "Use unique person and positive share as relative target weights. Equal weights mean equal desired minutes.",
+    "duties": "Use unique duty, bundle for work that stays together, owner matching person and allowed as pipe-separated consenting people including owner. Enter weekly whole minutes for noticing, booking, doing and followup. A bundle has one owner."
+  },
+  "method": "Add minutes by person and bundle. Allocate the total target in proportion to shares. Compare keeping the current plan with every permitted single bundle transfer and two-owner bundle exchange. A recipient must be allowed on every row. Minimize the largest absolute deviation, then total deviation and number of changes. Resolve ties by bundle code.",
+  "handoff": "Read balance together for planning minutes, total work and proposed changes. Check moves for the exact duties that change hands. Adjust estimates or remove an unaccepted recipient and run again.",
+  "limits": "Time alone misses stress, skill and preference. A local exchange may leave a better arrangement undiscovered. The proposal requires everyone’s agreement.",
+  "checks": "Transferring 30 gives 60 each in this example. Restricting every bundle to its owner leaves the original plan intact. A split-owner bundle must be corrected.",
+  "pilot": "Compare against how you currently divide work. After one week, check each person’s actual minutes and whether the proposed transfers felt workable.",
+  "review": {
+    "change": "A household summary compares the largest planning and total-time gaps before and after each proposal, with the original total-time ceiling.",
+    "guide": "Compare the three rows in householdGaps. Check planningImproves and totalImproves for changes too small to see after rounding.",
+    "test": "A reciprocal swap cuts the largest planning gap from 30 minutes to zero without raising a zero total-time ceiling. Exact ranking also catches a gain below one millionth of a minute.",
+    "limit": "Displayed minutes round to two decimal places. The comparison uses exact shares and considers one transfer or one reciprocal exchange at a time."
+  },
+  "upgrade": {
+    "table": "planningAlternative",
+    "title": "Compare how planning time is shared",
+    "guide": "Compare the normal and alternative planning gaps for each person. Use give and take to discuss a whole-bundle change from the original assignments. The alternative cannot increase the household’s largest current total-time gap.",
+    "example": "Moving Library to Lee leaves Ren with 40 planning minutes and Lee with 15. Both have 60 total minutes and the planning target is 27.5 each.",
+    "change": "A second comparison prioritizes planning time while guarding the largest existing total workload deviation.",
+    "limit": "The same shares apply to planning and total minutes. Only single transfers and reciprocal exchanges are considered."
+  },
+  "tip": "Check the largest remaining deviation when no move appears. The current split may already fit, or no allowed single transfer or swap improves it."
+}

@@ -1,0 +1,19 @@
+{
+  "name": "planning-share",
+  "version": "0.2.0",
+  "description": "Compare how much household planning and follow-through each person carries and suggest a fair exchange of whole responsibilities.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "planning-share": "cli.mjs"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check && node --test",
+    "demo": "node cli.mjs --demo"
+  }
+}

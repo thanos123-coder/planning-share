@@ -1,0 +1,77 @@
+{
+  "title": "Ren takes three shares",
+  "note": "Set Ren’s share to three and keep Lee’s at one. Their existing 90 and 30 minutes already meet the targets, so no bundle changes hands.",
+  "input": {
+    "people": [
+      {
+        "person": "Ren",
+        "share": 3
+      },
+      {
+        "person": "Lee",
+        "share": 1
+      }
+    ],
+    "duties": [
+      {
+        "duty": "Arrange music",
+        "bundle": "Music",
+        "owner": "Ren",
+        "allowed": "Ren",
+        "noticing": 10,
+        "booking": 20,
+        "doing": 20,
+        "followup": 10
+      },
+      {
+        "duty": "Reserve books",
+        "bundle": "Library",
+        "owner": "Ren",
+        "allowed": "Ren|Lee",
+        "noticing": 5,
+        "booking": 5,
+        "doing": 0,
+        "followup": 0
+      },
+      {
+        "duty": "Return books",
+        "bundle": "Library",
+        "owner": "Ren",
+        "allowed": "Ren|Lee",
+        "noticing": 0,
+        "booking": 0,
+        "doing": 20,
+        "followup": 0
+      },
+      {
+        "duty": "Market run",
+        "bundle": "Errands",
+        "owner": "Lee",
+        "allowed": "Lee|Ren",
+        "noticing": 5,
+        "booking": 0,
+        "doing": 25,
+        "followup": 0
+      }
+    ]
+  },
+  "table": "balance",
+  "expected": [
+    {
+      "person": "Ren",
+      "targetMinutes": 90,
+      "planning": 50,
+      "current": 90,
+      "proposedPlanning": 50,
+      "proposed": 90
+    },
+    {
+      "person": "Lee",
+      "targetMinutes": 30,
+      "planning": 5,
+      "current": 30,
+      "proposedPlanning": 5,
+      "proposed": 30
+    }
+  ]
+}
